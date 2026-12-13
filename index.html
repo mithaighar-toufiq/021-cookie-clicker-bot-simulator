@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#021 Cookie Clicker Bot Simulator</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="54" height="54" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#d98a2b" stroke="#f6ead6" stroke-width="3"/><circle cx="22" cy="24" r="5" fill="#3b2412"/><circle cx="40" cy="20" r="4" fill="#3b2412"/><circle cx="44" cy="40" r="5" fill="#3b2412"/><circle cx="26" cy="44" r="4" fill="#3b2412"/><circle cx="34" cy="32" r="3" fill="#3b2412"/></svg>
+<div><span class="tag">#021 · Intermediate</span><h1>Cookie Clicker Bot Simulator</h1><div>Click, upgrade, then watch a simulated bot do the clicking.</div></div></header>
+<main>
+<section class="card"><div class="big" id="count">0</div><div class="sub">cookies · <span id="cps">0</span>/sec · <span id="perClick">1</span> per click</div>
+<button id="cookieBtn" aria-label="Click the cookie"><svg width="220" height="220" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#e0a458" stroke="#8a5420" stroke-width="2"/><circle cx="20" cy="22" r="5" fill="#4a2a10"/><circle cx="42" cy="18" r="4" fill="#4a2a10"/><circle cx="46" cy="40" r="5" fill="#4a2a10"/><circle cx="25" cy="45" r="4" fill="#4a2a10"/><circle cx="33" cy="31" r="3.5" fill="#4a2a10"/><circle cx="15" cy="37" r="3" fill="#4a2a10"/></svg></button>
+<div class="row" style="justify-content:center"><button id="pauseBtn" class="alt">Pause</button><button id="resetBtn" class="alt">Reset game</button></div>
+<p id="msg" role="alert"></p>
+<h2>Stats</h2><div class="stats">
+<div>Total baked<b id="stTotal">0</b></div><div>Manual clicks<b id="stClicks">0</b></div>
+<div>Bot clicks (simulated)<b id="stBot">0</b></div><div>Play time<b id="stTime">0s</b></div></div>
+<h2>Achievements</h2><ul id="ach"><li>None yet — bake your first 100 cookies.</li></ul></section>
+<section>
+<div class="card"><p class="sim">SIMULATION — the bot only clicks inside this page. It does not automate any real website or game.</p>
+<h2>Bot controls</h2>
+<label for="botRate">Bot speed: <b id="botRateVal">5</b> clicks/sec (1–50)</label>
+<input type="range" id="botRate" min="1" max="50" value="5">
+<div class="row"><button id="botBtn">Start bot simulation</button><span id="botState" style="font-family:Arial">Bot: off</span></div>
+<p style="font-family:Arial">Bot efficiency vs manual: <b id="eff">—</b></p></div>
+<div class="card" style="margin-top:18px"><h2>Bakery upgrades</h2><div class="shop" id="shop"></div></div>
+</section></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
